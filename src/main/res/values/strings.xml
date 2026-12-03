@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi X</string>
+    <string name="scan">مسح الشبكات</string>
+    <string name="stop">إيقاف</string>
+    <string name="wps">WPS</string>
+    <string name="signal">قوة الإشارة</string>
+    <string name="empty">لا توجد شبكات — اضغط مسح</string>
+    <string name="root_ok">root متاح — الالتقاط مفعّل</string>
+    <string name="root_no">بدون root — تخمين فقط</string>
+    <string name="candidates">المرشّحون (اضغط للنسخ)</string>
+    <string name="start_capture">بدء الالتقاط</string>
+    <string name="crack">فك التشفير</string>
+    <string name="copied">تم النسخ</string>
+</resources>
